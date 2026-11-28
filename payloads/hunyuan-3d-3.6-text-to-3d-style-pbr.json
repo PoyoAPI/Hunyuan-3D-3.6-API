@@ -1,0 +1,9 @@
+{
+  "model": "hunyuan-3d/v3.6/text-to-3d",
+  "input": {
+    "prompt": "A round teapot with a dragon-shaped spout, a curled handle and a lid knob shaped like a lotus bud",
+    "style": "qinghuaci",
+    "enable_pbr": true,
+    "texture_format": "png"
+  }
+}

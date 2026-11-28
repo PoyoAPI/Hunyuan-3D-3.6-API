@@ -1,0 +1,8 @@
+{
+  "name": "poyo-hunyuan-3d-3-6-api-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}

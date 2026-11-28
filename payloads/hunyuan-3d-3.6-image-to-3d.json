@@ -1,0 +1,9 @@
+{
+  "model": "hunyuan-3d/v3.6/image-to-3d",
+  "input": {
+    "image_urls": [
+      "https://storage.poyo.ai/models/hunyuan-3d-3-6/examples/input-steampunk-owl-front-8ab04096913b.png"
+    ],
+    "enable_pbr": true
+  }
+}

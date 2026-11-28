@@ -1,0 +1,11 @@
+{
+  "model": "hunyuan-3d/v3.6/image-to-3d",
+  "input": {
+    "image_urls": [
+      "https://storage.poyo.ai/models/hunyuan-3d-3-6/examples/input-steampunk-owl-front-8ab04096913b.png"
+    ],
+    "back_image_url": "https://storage.poyo.ai/models/hunyuan-3d-3-6/examples/input-steampunk-owl-back-c1f6179c539a.png",
+    "left_image_url": "https://storage.poyo.ai/models/hunyuan-3d-3-6/examples/input-steampunk-owl-left-109d9c980a1b.png",
+    "ao_strength": 0.5
+  }
+}

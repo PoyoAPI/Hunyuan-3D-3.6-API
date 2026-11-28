@@ -1,0 +1,9 @@
+{
+  "model": "hunyuan-3d/v3.6/text-to-3d",
+  "input": {
+    "prompt": "A carved wooden chess knight with a flowing mane, flared nostrils and a ringed round base",
+    "generate_type": "Geometry",
+    "face_count": 300000,
+    "face_strict_mode": true
+  }
+}
